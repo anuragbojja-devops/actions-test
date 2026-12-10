@@ -29,6 +29,7 @@ jobs:
           echo "Hello $USERNAME"
           echo "Environment: $ENV"
           echo "Run tests: $RUN_TESTS"
+          echo "repo name $GITHUB_REPOSITORY"
       
       - name: when test it runs
         if: ${{ inputs.run_tests }}

@@ -30,7 +30,7 @@ jobs:
           echo "Environment: $ENV"
           echo "Run tests: $RUN_TESTS"
           echo "repo name ${GITHUB_REPOSITORY#*/}"
-          echo "branch ${GITHUB_REF}"
+          echo "branch ${GITHUB_REF}##*/"
       
       - name: when test it runs
         if: ${{ inputs.run_tests }}

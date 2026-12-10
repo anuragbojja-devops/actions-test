@@ -23,9 +23,13 @@ jobs:
       - name: printing inputs
         env: 
           USERNAME: ${{ inputs.username }}
-          ENV: ${{inputs.environment}}
+          ENV: ${{ inputs.environment }}
           RUN_TESTS: ${{ inputs.run_tests }}
         run: |
           echo "Hello $USERNAME"
           echo "Environment: $ENVIRONMENT"
           echo "Run tests: $RUN_TESTS"
+      
+      - name: when test it runs
+        if: ${{ inputs.run_tests }}
+        run: echo "this only runs when its testing"
